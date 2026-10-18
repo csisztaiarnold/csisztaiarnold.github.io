@@ -1,0 +1,13 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700">
+	<title>New Project</title>
+	<defs>
+		<image  width="700" height="700" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAArwAAAK8AQMAAAA3dP4AAAAAAXNSR0IB2cksfwAAAANQTFRF////p8QbyAAAAO5JREFUeJztzDEBAAAMAqDZv/QiePlBAHIjEYvFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFovFYrFYLBaLxWKxWCwWi8VisVgsFjcPOGQCvScBgIoAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+		.s0 { fill: #ff4b4b } 
+		.s1 { fill: #ffffff } 
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+	<path id="Shape 1" fill-rule="evenodd" class="s0" d="m700 0v700h-700v-700z"/>
+	<path id="Layer 1" fill-rule="evenodd" class="s1" d="m349.5 568c-120.8 0-218.5-97.7-218.5-218.5 0-120.8 97.7-218.5 218.5-218.5 120.8 0 218.5 97.7 218.5 218.5 0 120.8-97.7 218.5-218.5 218.5z"/>
+</svg>
